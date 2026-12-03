@@ -49,6 +49,19 @@ Database testing using SQLite and SQL queries.
 
 [View Project](./SQL-Testing/)
 
+### 5. Web UI Automation - Selenium
+
+Automated web UI testing using Python, Selenium WebDriver and pytest.
+
+- 8 automated tests (all passed)
+- Login and authentication testing
+- Checkbox interaction testing
+- Page Object Model (POM)
+- Automatic screenshots on test failure
+- HTML test report
+
+[View Project](./Web-UI-Automation-Selenium/)
+
 ## Repository
 
 [GitHub Repository](https://github.com/amateut/QA-IT-PORTFOLIO)
