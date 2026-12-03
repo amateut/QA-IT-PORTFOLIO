@@ -37,6 +37,18 @@ REST API testing using JSONPlaceholder.
 
 [View Project](./API-Testing-Postman/)
 
+### 4. SQL Testing - E-commerce Database
+
+Database testing using SQLite and SQL queries.
+
+- 3 related database tables
+- 28 test cases (all passed)
+- 25 groups of SQL queries
+- Data integrity and foreign key validation
+- Negative testing: UNIQUE, NOT NULL and FOREIGN KEY constraints
+
+[View Project](./SQL-Testing/)
+
 ## Repository
 
 [GitHub Repository](https://github.com/amateut/QA-IT-PORTFOLIO)
